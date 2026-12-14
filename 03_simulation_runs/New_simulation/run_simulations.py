@@ -34,12 +34,31 @@ STUDY_CASE = "iex_dam"
 logging.basicConfig(level=logging.WARNING)
 
 
+def keep_extra_files(folder: Path) -> dict:
+    """ASSUME empties <case>_iex_dam before writing its CSVs. Keep the other files of that
+    folder (market_order_analysis.py, summary.txt) so they can be put back after the run."""
+    if not folder.is_dir():
+        return {}
+    return {p.name: p.read_bytes() for p in folder.iterdir() if p.is_file() and p.suffix != ".csv"}
+
+
+def restore_extra_files(folder: Path, kept: dict) -> None:
+    if not kept:
+        return
+    folder.mkdir(parents=True, exist_ok=True)
+    for name, data in kept.items():
+        (folder / name).write_bytes(data)
+
+
 def run(case: str) -> None:
     print(f"=== running {case}", flush=True)
+    case_dir = OUT / f"{case}_{STUDY_CASE}"
+    kept = keep_extra_files(case_dir)
     world = World(database_uri=None, export_csv_path=str(OUT))
     world.bidding_strategies["storage_energy_heuristic_safe"] = StorageEnergyHeuristicSafeStrategy
     load_scenario_folder(world, inputs_path=str(HERE), scenario=case, study_case=STUDY_CASE)
     world.run()
+    restore_extra_files(case_dir, kept)
     print(f"=== finished {case}", flush=True)
 
 

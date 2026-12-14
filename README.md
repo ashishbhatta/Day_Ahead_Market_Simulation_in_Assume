@@ -42,7 +42,8 @@ market anlaysis/
 ├── setup_env.bat                ONE-CLICK SETUP: installs conda if needed and creates the environment
 ├── run_all_examples.bat         runs all offline example scripts (data preparation + analysis)
 ├── run_market_simulations.bat   re-runs the ASSUME market simulations (about 15-25 min)
-├── tools/                       helper batch files (find conda, activate the environment)
+├── setup_env.sh, run_all_examples.sh, run_market_simulations.sh   the same for macOS / Linux
+├── tools/                       helper scripts (find conda, activate the environment; .bat and .sh)
 ├── vendor/                      ASSUME wheel (development build used for the paper) + its MIT licence
 │
 ├── 01_raw_data/                 raw input data (bundled)
@@ -62,6 +63,9 @@ market anlaysis/
 ├── 07_documentation/            data inventory, data-source mapping, audit scripts, literature
 └── 08_unused_and_review_files/  other projects and tools, not used in the paper
 ```
+
+The GitHub branch `round2-portable` leaves out `06_paper_figures_and_tables`,
+`07_documentation/literature`, `07_documentation/ppt` and `08_unused_and_review_files` (see `.gitignore`).
 
 The project keeps its data in the numbered folders (`01_raw_data` to `04_simulation_outputs`)
 instead of a single `data/` folder. Each dataset stays next to the scripts that produce or use it,
@@ -92,6 +96,33 @@ Manual alternative, from any conda prompt opened in the project folder:
 conda env create -f environment.yml
 conda activate iex_analysis
 ```
+
+## Setup on macOS / Linux
+
+The Python code runs unchanged on macOS (Apple Silicon and Intel) and Linux. Instead of the `.bat`
+files, use the matching `.sh` scripts from a terminal opened in the project folder:
+
+```bash
+bash setup_env.sh               # finds conda or installs Miniforge into ~/miniforge3, creates "iex_analysis"
+bash run_all_examples.sh        # all offline example scripts (~2 min)
+bash run_market_simulations.sh  # re-run the ASSUME market simulations (~15-25 min)
+```
+
+`setup_env.sh` does the same as `setup_env.bat`: it looks for Miniforge/Miniconda/Anaconda in the usual
+places (`~/miniforge3`, `~/miniconda3`, `~/anaconda3`, `/opt/conda`, Homebrew), installs Miniforge if none
+is found (`curl` or `wget` needed), creates or updates the environment, and checks the imports.
+For single scripts, run `conda activate iex_analysis` and then the `python ...` commands below
+(use `/` instead of `\` in the paths).
+
+Options for the `.sh` scripts:
+
+- `IEX_ENV=<name>` uses another conda environment.
+- `IEX_NO_CONDA=1` skips conda and uses the `python` already on the PATH, for example your own venv
+  with the packages of `environment.yml`.
+
+Fonts: the figures use Times New Roman. macOS has it; on Linux, matplotlib falls back to another serif
+font unless Times New Roman is installed (e.g. `sudo apt install ttf-mscorefonts-installer`, then delete
+`~/.cache/matplotlib`).
 
 ## How to run the examples
 
