@@ -1,0 +1,9 @@
+Technology,Definition,Annual hours (h),Revenue at 32 paisa/kWh (NPR million),Revenue at 60 paisa/kWh (NPR million)
+PSH,Not discharging (idle or charging)  [paper Table 13],7708.8,246.7,462.5
+PSH,Not discharging and >= 100 MWh deliverable  [paper text],3428.8,109.7,205.7
+PSH,Idle (neither charging nor discharging),6950.9,222.4,417.1
+PSH,Idle and >= 100 MWh deliverable,2970.7,95.1,178.2
+BESS,Not discharging (idle or charging)  [paper Table 13],7766.7,248.5,466.0
+BESS,Not discharging and >= 100 MWh deliverable  [paper text],3621.1,115.9,217.3
+BESS,Idle (neither charging nor discharging),7196.9,230.3,431.8
+BESS,Idle and >= 100 MWh deliverable,3280.3,105.0,196.8

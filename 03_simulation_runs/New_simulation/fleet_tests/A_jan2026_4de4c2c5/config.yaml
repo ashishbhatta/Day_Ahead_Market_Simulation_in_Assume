@@ -1,0 +1,26 @@
+# IEX Day-Ahead Market, January 2026, PSH
+# Market opens 22:00 the previous day, closes 2 h later, delivers 96 x 15-min blocks 00:00-23:45.
+# Simulation index runs from 2025-12-31 22:00 to 2026-02-02 00:00; the padded edge slots are not delivered.
+
+iex_dam:
+  start_date: 2025-12-31 22:00
+  end_date: 2026-02-02 00:00
+  time_step: 0.25h
+  save_frequency_hours: 24
+
+  markets_config:
+    EOM:
+      operator: EOM_operator
+      product_type: energy
+      products:
+        - duration: 0.25h
+          count: 96
+          first_delivery: 2h
+      opening_frequency: 24h
+      opening_duration: 2h
+      volume_unit: MWh
+      maximum_bid_volume: 100000
+      maximum_bid_price: 10000
+      minimum_bid_price: 1
+      price_unit: INR/MWh
+      market_mechanism: pay_as_clear

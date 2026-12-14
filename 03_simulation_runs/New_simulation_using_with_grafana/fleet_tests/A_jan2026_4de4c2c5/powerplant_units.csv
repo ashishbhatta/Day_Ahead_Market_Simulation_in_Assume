@@ -1,0 +1,32 @@
+name,technology,bidding_EOM,fuel_type,emission_factor,max_power,min_power,efficiency,additional_cost,unit_operator
+Unit 2 Coal,hard coal,powerplant_energy_naive,hard coal,0.2,1481.985277,0,0.34,1661.58,Operator 2
+Coal_3 (lignite),lignite,powerplant_energy_naive,lignite,0.35,469.6159636,0,0.28,1663.59,Operator 3
+Coal_4 (lignite),lignite,powerplant_energy_naive,lignite,0.34,1965.184082,0,0.28,1831.27,Operator 4
+CCGTurbine_9,combined cycle gas turbine,powerplant_energy_naive,natural gas,0.1,162.1585243,0,0.5,1042.87,Operator 9
+CCGTurbine_10,combined cycle gas turbine,powerplant_energy_naive,natural gas,0.1,65.43496073,0,0.51,863.44,Operator 10
+CCGTurbine_11,combined cycle gas turbine,powerplant_energy_naive,natural gas,0.1,14.69794138,0,0.52,936.36,Operator 11
+CCGTurbine_12,combined cycle gas turbine,powerplant_energy_naive,natural gas,0.1,51.66445788,0,0.505,795.39,Operator 12
+CCGTurbine_13,combined cycle gas turbine,powerplant_energy_naive,natural gas,0.1,76.67579843,0,0.495,652.43,Operator 13
+Hydro1,hydro,powerplant_energy_naive,renewable,0,149.0119604,0,1,2217.18,Hydro Operator1
+Hydro2,hydro,powerplant_energy_naive,renewable,0,358.4779513,0,1,1985.041959,Hydro Operator2
+Hydro3,hydro,powerplant_energy_naive,renewable,0,406.2656,0,1,1626.545038,Hydro Operator3
+Hydro4,hydro,powerplant_energy_naive,renewable,0,451.5952905,0,1,1646.8343,Hydro Operator4
+Hydro5,hydro,powerplant_energy_naive,renewable,0,15.48846843,0,1,2048.082726,Hydro Operator5
+Hydro6,hydro,powerplant_energy_naive,renewable,0,520.3126202,0,1,1924.58368,Hydro Operator6
+Hydro7,hydro,powerplant_energy_naive,renewable,0,603.8449256,0,1,1262.537079,Hydro Operator7
+Hydro8,hydro,powerplant_energy_naive,renewable,0,189.6852247,0,1,1921.321396,Hydro Operator8
+Hydro9,hydro,powerplant_energy_naive,renewable,0,33.98037667,0,1,1650.953102,Hydro Operator9
+Hydro10,hydro,powerplant_energy_naive,renewable,0,134.0668821,0,1,2169.123182,Hydro Operator10
+Gas Turbine_10,gas,powerplant_energy_naive,natural gas,0.2,177.2844001,0,0.4,1,Operator 7
+Gas Turbine_11,gas,powerplant_energy_naive,natural gas,0.2,169.9232442,0,0.42,0.65,Operator 8
+CCGTurbine_1,combined cycle gas turbine,powerplant_energy_naive,natural gas,0.1,162.1585243,0,0.5,1042.87,Operator 9
+CCGTurbine_2,combined cycle gas turbine,powerplant_energy_naive,natural gas,0.1,65.43496073,0,0.51,863.44,Operator 10
+CCGTurbine_3,combined cycle gas turbine,powerplant_energy_naive,natural gas,0.1,14.69794138,0,0.52,936.36,Operator 11
+CCGTurbine_4,combined cycle gas turbine,powerplant_energy_naive,natural gas,0.1,51.66445788,0,0.505,795.39,Operator 12
+CCGTurbine_5,combined cycle gas turbine,powerplant_energy_naive,natural gas,0.1,76.67579843,0,0.495,652.43,Operator 13
+CCGTurbine_6,combined cycle gas turbine,powerplant_energy_naive,natural gas,0.1,111.5482865,0,0.42,898.5700959,Operator 14
+CCGTurbine_7,combined cycle gas turbine,powerplant_energy_naive,natural gas,0.1,157.7265247,0,0.45,815.2525932,Operator 15
+CCGTurbine_8,combined cycle gas turbine,powerplant_energy_naive,natural gas,0.1,79.93086177,0,0.51,865.6856663,Operator 16
+Wind Onshore,wind_onshore,powerplant_energy_naive,renewable,0,3216.3785,0,1,1450.11,vre_operator
+Solar,solar,powerplant_energy_naive,renewable,0,4904.23,0,1,1211.52,vre_operator
+Biomass,biomass,powerplant_energy_naive,biomass,0,646.3244,0,1,1886.45,vre_operator

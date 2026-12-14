@@ -1,0 +1,5 @@
+variable,ident,value,simulation
+avg_price,EOM,4844.2,iex2026_jan_nostorage_iex_dam
+total_cost,EOM,2.4618e+10,iex2026_jan_nostorage_iex_dam
+total_volume,EOM,4.6803e+06,iex2026_jan_nostorage_iex_dam
+capacity_factor,EOM,0.28812,iex2026_jan_nostorage_iex_dam

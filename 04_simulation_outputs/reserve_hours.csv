@@ -1,0 +1,9 @@
+tech,definition,annual_hours,rev_32p_MNPR,rev_60p_MNPR
+psh,idle,6950.9,222.4,417.1
+psh,nodis,7708.8,246.7,462.5
+psh,nodis_soc,3428.8,109.7,205.7
+psh,idle_soc,2970.7,95.1,178.2
+bess,idle,7196.9,230.3,431.8
+bess,nodis,7766.7,248.5,466.0
+bess,nodis_soc,3621.1,115.9,217.3
+bess,idle_soc,3280.3,105.0,196.8

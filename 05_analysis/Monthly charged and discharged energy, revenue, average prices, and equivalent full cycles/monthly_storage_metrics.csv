@@ -1,0 +1,12 @@
+Quantity,PSH Jan,BESS Jan,PSH Jun,BESS Jun
+Charged energy (MWh),4101.8,4695.0,8138.9,4436.9
+Discharged energy (MWh),3291.7,4352.0,6005.5,3863.9
+Gross discharge revenue (M NPR),31.75,41.51,63.03,40.76
+Charging cost (M NPR),14.55,16.66,28.21,15.65
+Net revenue (M NPR),17.2,24.85,34.82,25.11
+Average purchase price (NPR/MWh),3547.5,3547.5,3466.3,3528.2
+Average selling price (NPR/MWh),9646.7,9538.2,10495.4,10549.5
+Equivalent full cycles,5.54,12.09,10.11,10.73
+SOC at end of month (%),1.0,19.8,51.3,86.9
+Initial-SOC correction (M NPR),-2.03,-0.89,0.05,1.09
+Adjusted net revenue (M NPR),15.17,23.97,34.87,26.19

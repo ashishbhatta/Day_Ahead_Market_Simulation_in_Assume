@@ -1,0 +1,44 @@
+,cold_start_cost,efficiency,emission_factor,fuel_type,hot_start_cost,max_heat_extraction,max_power,min_power,node,simulation,technology,unit_operator,warm_start_cost
+Unit 1 Coal,0,0.33,0.3,hard coal,0,0,2053.5,0,node0,iex2026_jan_bess_iex_dam,hard coal,Operator 1,0
+Unit 2 Coal,0,0.34,0.2,hard coal,0,0,1482,0,node0,iex2026_jan_bess_iex_dam,hard coal,Operator 2,0
+Coal_3 (lignite),0,0.28,0.35,lignite,0,0,469.62,0,node0,iex2026_jan_bess_iex_dam,lignite,Operator 3,0
+Coal_4 (lignite),0,0.28,0.34,lignite,0,0,1965.2,0,node0,iex2026_jan_bess_iex_dam,lignite,Operator 4,0
+Coal_5,0,0.31,0.29,hard coal,0,0,2068.1,0,node0,iex2026_jan_bess_iex_dam,hard coal,Operator 6,0
+Coal_6,0,0.27,0.29,hard coal,0,0,1233.7,0,node0,iex2026_jan_bess_iex_dam,hard coal,Operator 7,0
+Gas Turbine_10,0,0.4,0.2,natural gas,0,0,177.28,0,node0,iex2026_jan_bess_iex_dam,gas,Operator 7,0
+Coal_7,0,0.29,0.29,hard coal,0,0,1369.6,0,node0,iex2026_jan_bess_iex_dam,hard coal,Operator 8,0
+Gas Turbine_11,0,0.42,0.2,natural gas,0,0,169.92,0,node0,iex2026_jan_bess_iex_dam,gas,Operator 8,0
+Coal_8,0,0.31,0.29,hard coal,0,0,1546.5,0,node0,iex2026_jan_bess_iex_dam,hard coal,Operator 9,0
+CCGTurbine_1,0,0.5,0.1,natural gas,0,0,162.16,0,node0,iex2026_jan_bess_iex_dam,combined cycle gas turbine,Operator 9,0
+Coal_9,0,0.35,0.29,hard coal,0,0,316.19,0,node0,iex2026_jan_bess_iex_dam,hard coal,Operator 10,0
+CCGTurbine_2,0,0.51,0.1,natural gas,0,0,65.435,0,node0,iex2026_jan_bess_iex_dam,combined cycle gas turbine,Operator 10,0
+Coal_10,0,0.28,0.29,hard coal,0,0,184.23,0,node0,iex2026_jan_bess_iex_dam,hard coal,Operator 11,0
+CCGTurbine_3,0,0.52,0.1,natural gas,0,0,14.698,0,node0,iex2026_jan_bess_iex_dam,combined cycle gas turbine,Operator 11,0
+Hydro1,0,1,0,renewable,0,0,149.01,0,node0,iex2026_jan_bess_iex_dam,hydro,Hydro Operator1,0
+Hydro2,0,1,0,renewable,0,0,358.48,0,node0,iex2026_jan_bess_iex_dam,hydro,Hydro Operator2,0
+Hydro3,0,1,0,renewable,0,0,406.27,0,node0,iex2026_jan_bess_iex_dam,hydro,Hydro Operator3,0
+Hydro4,0,1,0,renewable,0,0,451.6,0,node0,iex2026_jan_bess_iex_dam,hydro,Hydro Operator4,0
+Hydro5,0,1,0,renewable,0,0,15.488,0,node0,iex2026_jan_bess_iex_dam,hydro,Hydro Operator5,0
+Hydro6,0,1,0,renewable,0,0,520.31,0,node0,iex2026_jan_bess_iex_dam,hydro,Hydro Operator6,0
+Hydro7,0,1,0,renewable,0,0,603.84,0,node0,iex2026_jan_bess_iex_dam,hydro,Hydro Operator7,0
+Hydro8,0,1,0,renewable,0,0,189.69,0,node0,iex2026_jan_bess_iex_dam,hydro,Hydro Operator8,0
+Hydro9,0,1,0,renewable,0,0,33.98,0,node0,iex2026_jan_bess_iex_dam,hydro,Hydro Operator9,0
+Hydro10,0,1,0,renewable,0,0,134.07,0,node0,iex2026_jan_bess_iex_dam,hydro,Hydro Operator10,0
+CCGTurbine_4,0,0.505,0.1,natural gas,0,0,51.664,0,node0,iex2026_jan_bess_iex_dam,combined cycle gas turbine,Operator 12,0
+CCGTurbine_5,0,0.495,0.1,natural gas,0,0,76.676,0,node0,iex2026_jan_bess_iex_dam,combined cycle gas turbine,Operator 13,0
+CCGTurbine_6,0,0.42,0.1,natural gas,0,0,111.55,0,node0,iex2026_jan_bess_iex_dam,combined cycle gas turbine,Operator 14,0
+CCGTurbine_7,0,0.45,0.1,natural gas,0,0,157.73,0,node0,iex2026_jan_bess_iex_dam,combined cycle gas turbine,Operator 15,0
+CCGTurbine_8,0,0.51,0.1,natural gas,0,0,79.931,0,node0,iex2026_jan_bess_iex_dam,combined cycle gas turbine,Operator 16,0
+Nuclear1,0,0.45,0,uranium,0,0,65.041,0,node0,iex2026_jan_bess_iex_dam,nuclear,NuclearOp1,0
+Nuclear2,0,0.45,0,uranium,0,0,13.494,0,node0,iex2026_jan_bess_iex_dam,nuclear,NuclearOp2,0
+Nuclear3,0,0.35,0,uranium,0,0,58.538,0,node0,iex2026_jan_bess_iex_dam,nuclear,NuclearOp3,0
+Nuclear4,0,0.35,0,uranium,0,0,54.302,0,node0,iex2026_jan_bess_iex_dam,nuclear,NuclearOp4,0
+Nuclear5,0,0.35,0,uranium,0,0,66.103,0,node0,iex2026_jan_bess_iex_dam,nuclear,NuclearOp5,0
+Nuclear6,0,0.39,0,uranium,0,0,50.009,0,node0,iex2026_jan_bess_iex_dam,nuclear,NuclearOp6,0
+Nuclear7,0,0.34,0,uranium,0,0,30.186,0,node0,iex2026_jan_bess_iex_dam,nuclear,NuclearOp7,0
+Nuclear8,0,0.4,0,uranium,0,0,64.857,0,node0,iex2026_jan_bess_iex_dam,nuclear,NuclearOp8,0
+Nuclear9,0,0.37,0,uranium,0,0,53.347,0,node0,iex2026_jan_bess_iex_dam,nuclear,NuclearOp9,0
+Nuclear10,0,0.32,0,uranium,0,0,25.817,0,node0,iex2026_jan_bess_iex_dam,nuclear,NuclearOp10,0
+Wind Onshore,0,1,0,renewable,0,0,3216.4,0,node0,iex2026_jan_bess_iex_dam,wind_onshore,vre_operator,0
+Solar,0,1,0,renewable,0,0,4904.2,0,node0,iex2026_jan_bess_iex_dam,solar,vre_operator,0
+Biomass,0,1,0,biomass,0,0,646.32,0,node0,iex2026_jan_bess_iex_dam,biomass,vre_operator,0

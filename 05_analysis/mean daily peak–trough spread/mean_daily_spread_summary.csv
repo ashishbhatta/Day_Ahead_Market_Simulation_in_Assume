@@ -1,0 +1,7 @@
+run,month,days,actual_spread,simulated_spread,difference,difference_%
+iex2026_jan_bess_iex_dam,January,31,6739.86,5423.01,-1316.85,-19.54
+iex2026_jan_nostorage_iex_dam,January,31,6739.86,5423.01,-1316.85,-19.54
+iex2026_jan_psh_iex_dam,January,31,6739.86,5416.09,-1323.77,-19.64
+iex2026_jun_bess_iex_dam,June,30,8818.95,5938.11,-2880.84,-32.67
+iex2026_jun_nostorage_iex_dam,June,30,8818.95,5944.25,-2874.7,-32.6
+iex2026_jun_psh_iex_dam,June,30,8818.95,5933.4,-2885.55,-32.72

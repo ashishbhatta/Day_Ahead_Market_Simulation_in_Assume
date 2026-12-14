@@ -1,0 +1,5 @@
+case,blocks,discharging,charging,idle,not_discharging,not_discharging_soc,idle_soc
+PSH Jan,2976.0,37.75,47.5,658.75,706.25,240.25,210.75
+BESS Jan,2976.0,48.25,52.25,643.5,695.75,371.0,332.75
+PSH Jun,2880.0,63.25,86.5,570.25,656.75,366.0,314.5
+BESS Jun,2880.0,42.5,48.5,629.0,677.5,269.25,247.25

@@ -1,0 +1,24 @@
+
+1. Intall miniconda / Ananconda (any one)
+2. Open Anaconda Prompt
+3. Create a new environment
+conda create --name assume  #Creating new environment
+
+4. Activate the newly created environment
+conda activate assume #Activate assume environment
+
+5. Install the assume framework (directly from GitHub not from PyPI)
+
+!pip install git+https://github.com/assume-framework/assume.git
+
+6. Intall Jupyter notebook
+conda install jupyter notebook
+
+7. Download examples files
+https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fassume-framework%2Fassume%2Ftree%2Fmain%2Fexamples%2Fnotebooks
+
+Inside Jupyter notebook
+8. Clone the assume repo
+Clone assume repo: !git clone --depth=1 https://github.com/assume-framework/assume.git assume-repo
+
+

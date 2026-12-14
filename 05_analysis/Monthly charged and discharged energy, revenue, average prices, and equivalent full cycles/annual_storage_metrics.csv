@@ -1,0 +1,11 @@
+Quantity,PSH,BESS
+Adjusted net revenue Jan (M NPR),15.17,23.97
+Adjusted net revenue Jun (M NPR),34.87,26.19
+Discharged energy Jan (MWh),3291.7,4352.0
+Discharged energy Jun (MWh),6005.5,3863.9
+Scaling factor N_op (345/61),5.656,5.656
+Annual earning (M NPR/yr),283.0,283.7
+Annual discharge (GWh/yr),52.6,46.5
+ARR (M NPR/yr),2122.0,1915.0
+Revenue gap (M NPR/yr),1839.0,1631.3
+ARR recovered (%),13.3,14.8

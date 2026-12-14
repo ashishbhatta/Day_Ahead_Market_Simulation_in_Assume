@@ -1,0 +1,7 @@
+run,month,snapshot,period,n_obs,mean_actual,MAE,RMSE,RMSE_%_of_mean,Pearson_r,MAE_%_of_mean,MAE_vs_mean_%
+iex2026_jan_bess_iex_dam,January,DAM_Market Snapshot January.xlsx,2026-01-01 to 2026-01-31,2976,3864.46,1850.19,2252.53,58.29,0.54,47.88,-52.12
+iex2026_jan_nostorage_iex_dam,January,DAM_Market Snapshot January.xlsx,2026-01-01 to 2026-01-31,2976,3864.46,1856.65,2260.67,58.5,0.54,48.04,-51.96
+iex2026_jan_psh_iex_dam,January,DAM_Market Snapshot January.xlsx,2026-01-01 to 2026-01-31,2976,3864.46,1852.65,2255.53,58.37,0.54,47.94,-52.06
+iex2026_jun_bess_iex_dam,June,DAM_Market Snapshot June.xlsx,2026-06-01 to 2026-06-30,2880,5168.22,1912.31,2346.72,45.41,0.77,37.0,-63.0
+iex2026_jun_nostorage_iex_dam,June,DAM_Market Snapshot June.xlsx,2026-06-01 to 2026-06-30,2880,5168.22,1915.77,2349.29,45.46,0.77,37.07,-62.93
+iex2026_jun_psh_iex_dam,June,DAM_Market Snapshot June.xlsx,2026-06-01 to 2026-06-30,2880,5168.22,1914.73,2348.75,45.45,0.77,37.05,-62.95

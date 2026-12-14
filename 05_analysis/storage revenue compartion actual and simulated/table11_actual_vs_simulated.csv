@@ -1,0 +1,11 @@
+Quantity,PSH Jan Sim.,PSH Jan Actual,BESS Jan Sim.,BESS Jan Actual,PSH Jun Sim.,PSH Jun Actual,BESS Jun Sim.,BESS Jun Actual
+Mean daily spread (INR/MWh),5423.0,6739.9,5423.0,6739.9,5944.2,8819.0,5944.2,8819.0
+Charged energy (MWh),4101.8,9759.4,4695.0,5739.6,8138.9,8479.2,4436.9,5302.8
+Discharged energy (MWh),3291.7,7235.7,4352.0,5026.0,6005.5,6174.4,3863.9,4733.4
+Avg. buy price (NPR/MWh),3547.5,3988.9,3547.5,3975.6,3466.3,3963.6,3528.2,5612.9
+Avg. sell price (NPR/MWh),9646.7,11041.5,9538.2,10406.5,10495.4,14797.1,10549.5,14230.4
+Equivalent full cycles,5.54,12.18,12.09,13.96,10.11,10.39,10.73,13.15
+Gross revenue (M NPR),31.75,79.89,41.51,52.3,63.03,91.36,40.76,67.36
+Charging cost (M NPR),14.55,38.93,16.66,22.82,28.21,33.61,15.65,29.76
+Adjusted net revenue (M NPR),15.17,40.8,23.97,30.44,34.87,58.49,26.19,38.03
+SOC at end of month (%),1.0,45.0,19.8,90.5,51.3,66.7,86.9,63.8

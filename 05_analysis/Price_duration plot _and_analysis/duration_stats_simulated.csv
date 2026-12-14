@@ -1,0 +1,7 @@
+run,month,period,min,max,mean,distinct_values,blocks,share_at_2217_pm1%,share_5900-6200,share_at_run_max
+iex2026_jan_bess_iex_dam,January,2026-01-01 to 2026-01-31,2217.2,9947.5,4844.53,37,2976,35.18,46.91,0.87
+iex2026_jan_nostorage_iex_dam,January,2026-01-01 to 2026-01-31,2217.2,9947.5,4850.99,20,2976,35.18,47.48,0.87
+iex2026_jan_psh_iex_dam,January,2026-01-01 to 2026-01-31,2217.2,9947.5,4846.85,33,2976,35.18,47.04,0.87
+iex2026_jun_bess_iex_dam,June,2026-06-01 to 2026-06-30,1450.1,9947.5,4831.93,36,2880,32.19,39.72,4.2
+iex2026_jun_nostorage_iex_dam,June,2026-06-01 to 2026-06-30,1450.1,9947.5,4835.79,32,2880,32.15,39.86,4.2
+iex2026_jun_psh_iex_dam,June,2026-06-01 to 2026-06-30,1450.1,9947.5,4833.19,34,2880,32.29,39.83,4.2

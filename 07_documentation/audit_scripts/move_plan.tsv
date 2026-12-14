@@ -1,0 +1,47 @@
+source	destination	reason
+Electricity Market/scraped data	01_raw_data/IEX_scraped_aggregate_demand_supply	Raw IEX aggregate demand/supply downloads (Jan & June 2026) and the scraper scripts that fetched them
+Electricity Market/digitized IEX plot	01_raw_data/IEX_digitized_bid_curves	Digitized IEX buy/sell curves (1 Jan 2026) used to understand bid curves
+Electricity Market/Assume toolbox/plot to digitize 2.png	01_raw_data/IEX_digitized_bid_curves/plot to digitize 2.png	Source image for digitization
+Electricity Market/Assume toolbox/IEX demand and supply.csv	01_raw_data/IEX demand and supply.csv	Raw IEX demand/supply export
+Electricity Market/Assume toolbox/IEX_Indian Market Modelling/wind data	01_raw_data/CEA_daily_generation_reports	CEA daily renewable/hydro generation reports (2026) + extraction scripts, basis of wind/hydro/biomass availability factors
+Electricity Market/Assume toolbox/India Capacity factor	01_raw_data/India_capacity_factor_gridpath_dataset	External India capacity-factor / GridPath dataset (not directly traced to paper inputs)
+Electricity Market/Assume toolbox/capacity_factors	01_raw_data/capacity_factors_misc	Capacity factor data (not directly traced to paper inputs)
+mehod and materials	02_processed_data/availability_factor_preparation	Availability-factor calculation (solar irradiance, hydro/wind/biomass) -> 15-min availability CSVs (paper Sec. 3.3-3.6)
+Day_Ahead_Market_Simulation_in_Assume-main	02_processed_data/public_GitHub_repo_snapshot	Snapshot of public GitHub repo (Data Availability statement): demand_df extractor notebook, input workbook, copies of paper results
+Electricity Market/Assume toolbox/IEX_Indian Market Modelling/Market modelling used in paper	03_simulation_runs/A_PAPER_PSH_Jan_June_2026	PAPER: PSH Jan (156.03) and June (119.02) runs - scripts, inputs, outputs together
+Market modelling IEX	03_simulation_runs/B_PAPER_BESS_Jan_4h_and_October_runs	PAPER: BESS Jan 4h run (144.50) + other October BESS/PSH runs
+Market modelling IEX (review)	03_simulation_runs/C_review_round_sensitivity_and_MonteCarlo_runs	Review-round re-runs: Monte Carlo, thermal 0.8/1.2, 20 demand agents, no-storage (later ASSUME version)
+Electricity Market/Assume toolbox/IEX_Indian Market Modelling/Simulation_files_used in paper	03_simulation_runs/D_archived_snapshot_24Oct_and_old_simulations	Zip snapshot of runs on 24 Oct (contains PSH paper runs) + older Project B runs
+IEX Modelling	03_simulation_runs/E_early_and_test_runs/IEX Modelling	Early ASSUME test runs (example_01c)
+Market Analaysis	03_simulation_runs/E_early_and_test_runs/Market Analaysis	Early ASSUME experiments (examples, electrolyser, project A/B/C)
+Electricity Market/Assume toolbox/IEX_Input_old	03_simulation_runs/E_early_and_test_runs/IEX_Input_old	Old IEX input/output sets
+Electricity Market/Assume toolbox/IEX_Indian Market Modelling/example_01a	03_simulation_runs/E_early_and_test_runs/example_01a	Early IEX example input set
+June and Jan market order with monte carlo	05_analysis/MonteCarlo_market_order_analysis	Monte Carlo (+-5% forecast error) market-order workbooks and analyze.py
+Electricity Market/Assume toolbox/IEX_Indian Market Modelling/Plots for SOC and Dispatch	05_analysis/SOC_and_dispatch_plots	Grafana exports + plotly SVG/HTML for dispatch/SOC figures (paper Figs. 14-21)
+Electricity Market/Assume toolbox/IEX_Indian Market Modelling/Energy charging and discharing	05_analysis/energy_charging_discharging	Charging/discharging workbooks from market orders
+Electricity Market/Assume toolbox/IEX_Indian Market Modelling/ESS Idle hour calculation	05_analysis/ESS_idle_hour_calculation	Idle/reserve hour workbooks (paper Table 8 hours)
+Electricity Market/Assume toolbox/IEX_Indian Market Modelling/Plot in Collab	05_analysis/plot_in_colab	Colab plotting inputs
+Electricity Market/Assume toolbox/LCOS- PSP.xlsx	05_analysis/LCOS/LCOS- PSP.xlsx	LCOS calculation for PSH (paper Tables 2-3)
+Electricity Market/Assume toolbox/IEX_Indian Market Modelling	05_analysis/IEX_market_analysis_workbench	Remaining analysis workbooks: MAE/RMSE (Table 3), MCV averages, DSM charges, price bands, supply/demand curves
+Electricity Market/MDPI paper	06_paper_figures_and_tables/MDPI_paper_materials	Manuscript zips, references, duplicate copies of MonteCarlo and method folders
+Electricity Market/Market_Modellinng_MDPI	06_paper_figures_and_tables/Market_Modellinng_MDPI	Zip of Market modelling IEX folder kept for the paper
+Electricity Market/Response to reviewer	06_paper_figures_and_tables/Response_to_reviewers	Responses to reviewers, input-data zip, manuscript PDF
+Electricity Market/Assume toolbox/Methodology	06_paper_figures_and_tables/Methodology_figure_sources	Source files of methodology figure (paper Fig. 6)
+Electricity Market/Assume toolbox/Evaluation_of_a_pumped_storage_plant_participating_in_IEX_day_ahead_market_using_Agent_based_modeling (1).docx	06_paper_figures_and_tables/earlier_drafts/Evaluation_of_a_pumped_storage_plant_participating_in_IEX_day_ahead_market_using_Agent_based_modeling (1).docx	Earlier manuscript draft
+Electricity Market/Assume toolbox/Agent Based Modelling of EnergyStorageSystems participating in a_cross-border market.docx	06_paper_figures_and_tables/earlier_drafts/Agent Based Modelling of EnergyStorageSystems participating in a_cross-border market.docx	Earlier manuscript draft
+Electricity Market/Assume toolbox/Assume ppt	07_documentation/ASSUME_presentations	ASSUME tutorials and progress presentations
+Electricity Market/Assume toolbox/storage strategy	07_documentation/storage_strategy_notes	Notes on the storage heuristic bidding strategy
+Electricity Market/Assume toolbox/Assume_install.txt	07_documentation/Assume_install.txt	ASSUME installation notes
+Electricity Market/Assume toolbox/Timeline.xlsx	07_documentation/Timeline.xlsx	Project timeline
+Electricity Market/environment - Copy.yml	07_documentation/environment - Copy.yml	Conda environment export (assume env)
+Electricity Market/Assume toolbox/Deviation Settlement Mechanism (DSM) prepared by Ranju.pptx	07_documentation/presentations/Deviation Settlement Mechanism (DSM) prepared by Ranju.pptx	DSM background presentation
+Electricity Market/Assume toolbox/Reserve Capacity Pricing in Hydro Dominated Market.pptx	07_documentation/presentations/Reserve Capacity Pricing in Hydro Dominated Market.pptx	Reserve capacity presentation
+Electricity Market/Papers	07_documentation/literature	Literature / reference papers
+Electricity Market/Conference_Interested	08_unused_and_review_files/other_projects/Conference_Interested	Other conference papers (Norway, Thailand) - separate projects
+Electricity Market/Assume toolbox/RESET	08_unused_and_review_files/other_projects/RESET	Methodology figures for a different project (RESET)
+Electricity Market/SpineOPT examples	08_unused_and_review_files/other_tools/SpineOPT examples	SpineOPT experiments - not used in paper
+Electricity Market/Assume toolbox/Spine software	08_unused_and_review_files/other_tools/Spine software	Spine software files - not used in paper
+Electricity Market/Assume toolbox/.spinetoolbox	08_unused_and_review_files/other_tools/.spinetoolbox	Spine Toolbox project metadata - not used in paper
+Electricity Market/PowerWorld_cracked	08_unused_and_review_files/other_tools/PowerWorld_cracked	PowerWorld simulator and assignments - not used in paper
+Electricity Market/example_02e.zip	08_unused_and_review_files/other_tools/example_02e.zip	ASSUME example archive - not used in paper
+Electricity Market/IOP-ConfSer-template.docx	08_unused_and_review_files/other_projects/IOP-ConfSer-template.docx	Conference template - not used in paper

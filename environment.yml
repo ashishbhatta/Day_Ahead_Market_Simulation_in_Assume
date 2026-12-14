@@ -1,0 +1,41 @@
+# Conda environment for the IEX day-ahead market / energy storage project.
+# Create it with setup_env.bat (recommended) or:
+#     conda env create -f environment.yml
+#
+# Only the conda-forge channel is used (no Anaconda "defaults" channel, so no Terms-of-Service prompt).
+# The Python packages are installed with pip and pinned to the versions with which the simulation
+# results in 04_simulation_outputs were validated (identical results).
+# ASSUME is a development build (0.6.1.dev205, git commit 9d572b6f of
+# github.com/assume-framework/assume) and is installed from the wheel bundled in vendor/.
+name: iex_analysis
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      # --- data handling and plotting (all scripts) ---
+      - numpy==2.5.5
+      - pandas==3.0.6
+      - scipy==1.18.1
+      - matplotlib==3.11.2
+      - openpyxl==3.1.5
+      - scikit-learn==1.10.0
+      - plotly==7.2.0
+      - requests==2.34.2
+      # --- online data-collection scripts only (01_raw_data/IEX_scraped_aggregate_demand_supply) ---
+      - selenium==4.55.0
+      # --- ASSUME agent-based market simulation and its dependencies ---
+      - pyyaml==6.0.4
+      - tqdm==4.70.1
+      - argcomplete==3.8.0
+      - nest-asyncio2==1.7.4
+      - mango-agents==2.4.0
+      - python-dateutil==4.0.0
+      - sqlalchemy==2.1.10
+      - psycopg[binary]==3.3.9
+      - pyomo==6.11.0
+      - xarray==2026.12.0
+      - highspy==1.16.1
+      - ./vendor/assume_framework-0.6.1.dev205+g9d572b6f7.d20261214-py3-none-any.whl

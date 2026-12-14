@@ -1,0 +1,2 @@
+name,technology,bidding_EOM,bidding_CRM_pos,bidding_CRM_neg,max_power_charge,max_power_discharge,efficiency_charge,efficiency_discharge,min_soc,max_soc,capacity,initial_soc,additional_cost_charge,additional_cost_discharge,natural_inflow,unit_operator
+Storage Nepal,PSPP,storage_energy_heuristic_safe,storage_capacity_heuristic_balancing_pos,storage_capacity_heuristic_balancing_neg,100,100,0.83,0.89,0.01,1.0,600,0.5,0.1,0.1,0,NepalOperator

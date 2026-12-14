@@ -1,0 +1,16 @@
+# Not part of the public repository
+06_paper_figures_and_tables/
+07_documentation/literature/
+07_documentation/ppt/
+08_unused_and_review_files/
+
+# Regenerable / local files
+03_simulation_runs/New_simulation_using_with_grafana/outputs/local_db/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+assume.log
+condaenv.*.requirements.txt
+~$*
+*.tmp
+.env

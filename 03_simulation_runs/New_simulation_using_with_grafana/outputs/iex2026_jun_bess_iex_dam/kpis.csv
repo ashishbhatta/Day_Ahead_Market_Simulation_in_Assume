@@ -1,0 +1,5 @@
+variable,ident,value,simulation
+avg_price,EOM,4854.7,iex2026_jun_bess_iex_dam
+total_cost,EOM,3.0254e+10,iex2026_jun_bess_iex_dam
+total_volume,EOM,5.5952e+06,iex2026_jun_bess_iex_dam
+capacity_factor,EOM,0.31061,iex2026_jun_bess_iex_dam

@@ -1,0 +1,29 @@
+Simulation starts : 2026-06-01 00:00:00
+Simulation ends : 2026-07-01 08:15:00
+----------------------------------------------------------------
+total number of hours between start and end date is 728.25
+total number of slots between start and end date is 2913.
+number of slots in the market_order.csv file is 483.
+number of hours in the market_order.csv file is 120.75
+----------------------------------------------------------------
+Total slots storage is not schedule (P=0) is 104.
+Total slots storage is charging (P<0) is 196
+Total slots storage is discharging (P>0) is 183.
+Total slots storage has SOC out of limit 2430.0.
+----------------------------------------------------------------
+Total hours storage is not schedule (P=0) is 26.0.
+Total hours storage is charging (P<0) is 49.0
+Total hours storage is discharging (P>0) is 45.75.
+Total hours storage has SOC out of limit 607.5
+
+Total charging energy: -4470.79
+Total discharging energy: 4175.30
+Sum of charging and discharging energy: -295.49
+----------------------------------------
+Total charging cost: -9859046.88 INR
+Total discharging cost: 27525400.51 INR
+Arbitrage revenue: = 17666353.63 INR 
+----------------------------------------
+Total charging cost: -15.77 million NPR
+Total discharging cost: 44.04 million NPR
+Arbitrage revenue: = 28.27 million NPR

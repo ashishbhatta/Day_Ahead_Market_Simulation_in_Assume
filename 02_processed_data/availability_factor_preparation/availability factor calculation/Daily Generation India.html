@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+<button onclick="openAll()">Open All Reports</button>
+
+<script>
+function openAll() {
+    for (let d = 1; d <= 31; d++) {
+        let dd = String(d).padStart(2, '0');
+        window.open(
+            `https://npp.gov.in/public-reports/cea/daily/dgr/${dd}-07-2026/dgr1-2026-07-${dd}.pdf`,
+            '_blank'
+        );
+    }
+}
+</script>
+
+</body>
+</html>

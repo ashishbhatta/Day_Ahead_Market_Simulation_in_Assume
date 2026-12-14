@@ -1,0 +1,11 @@
+﻿name,technology,bidding_EOM,max_power,min_power,price,unit_operator
+InflexDe1,inflex_demand,demand_energy_naive,10000,0,1000,eom_de
+InflexDe2,inflex_demand,demand_energy_naive,10000,0,2000,eom_de
+InflexDe3,inflex_demand,demand_energy_naive,10000,0,3001,eom_de
+InflexDe4,inflex_demand,demand_energy_naive,10000,0,4001,eom_de
+InflexDe5,inflex_demand,demand_energy_naive,10000,0,5001,eom_de
+InflexDe6,inflex_demand,demand_energy_naive,10000,0,6001,eom_de
+InflexDe7,inflex_demand,demand_energy_naive,10000,0,7001,eom_de
+InflexDe8,inflex_demand,demand_energy_naive,10000,0,8001,eom_de
+InflexDe9,inflex_demand,demand_energy_naive,10000,0,9001,eom_de
+InflexDe10,inflex_demand,demand_energy_naive,15000,0,9999,eom_de

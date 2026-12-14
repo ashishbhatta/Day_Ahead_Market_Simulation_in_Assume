@@ -1,0 +1,11 @@
+,max_power,min_power,node,simulation,technology,unit_operator
+InflexDe1,-10000,-0,node0,iex2026_jan_psh_iex_dam,inflex_demand,eom_de
+InflexDe2,-10000,-0,node0,iex2026_jan_psh_iex_dam,inflex_demand,eom_de
+InflexDe3,-10000,-0,node0,iex2026_jan_psh_iex_dam,inflex_demand,eom_de
+InflexDe4,-10000,-0,node0,iex2026_jan_psh_iex_dam,inflex_demand,eom_de
+InflexDe5,-10000,-0,node0,iex2026_jan_psh_iex_dam,inflex_demand,eom_de
+InflexDe6,-10000,-0,node0,iex2026_jan_psh_iex_dam,inflex_demand,eom_de
+InflexDe7,-10000,-0,node0,iex2026_jan_psh_iex_dam,inflex_demand,eom_de
+InflexDe8,-10000,-0,node0,iex2026_jan_psh_iex_dam,inflex_demand,eom_de
+InflexDe9,-10000,-0,node0,iex2026_jan_psh_iex_dam,inflex_demand,eom_de
+InflexDe10,-15000,-0,node0,iex2026_jan_psh_iex_dam,inflex_demand,eom_de
