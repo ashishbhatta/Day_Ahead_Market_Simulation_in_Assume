@@ -18,9 +18,9 @@ set "FAILED_LIST="
 rem ---------------- A. data preparation ----------------
 call :run "CEA reports to daily wind generation" "01_raw_data\CEA_daily_generation_reports\wind_data_extract.py"
 call :run "CEA reports to daily biomass generation" "01_raw_data\CEA_daily_generation_reports\Bagess_data_extract.py"
-call :run "Hydro availability factor (15 min)" "02_processed_data\availability_factor_preparation\hydro\availability_factor_hydropower.py"
-call :run "Solar availability factor (15 min)" "02_processed_data\availability_factor_preparation\solar\solar_availability_factor.py"
-call :run "Wind and biomass availability factor, January 2026" "02_processed_data\availability_factor_preparation\wind and biomass\Availabity_factor_wind_biomass.py"
+call :run "Hydro availability factor (15 min)" "02_processed_data\availability_factors\hydro\availability_factor_hydropower.py"
+call :run "Solar availability factor (15 min)" "02_processed_data\availability_factors\solar\solar_availability_factor.py"
+call :run "Wind and biomass availability factor, January 2026" "02_processed_data\availability_factors\wind and biomass\Availabity_factor_wind_biomass.py"
 call :run "IEX aggregate demand to 10 demand units" "02_processed_data\demand_units\demand_units_extractor.py" --no-plot
 
 rem ---------------- B. simulation post-processing ----------------
@@ -36,7 +36,7 @@ call :run "MCV error metrics" "05_analysis\mcv_error_metrics\mcv_error_metrics.p
 for /d %%D in ("05_analysis\mean daily peak*") do call :run "Mean daily peak-trough price spread" "%%D\Mean-price_spread.py"
 call :run "Price duration curves" "05_analysis\Price_duration plot _and_analysis\price_duration_analysis.py"
 call :run "Market-order analysis (365 days)" "05_analysis\market order analysis (uses 365 days)\market_order_analysis.py"
-set "M=05_analysis\Monthly charged and discharged energy, revenue, average prices, and equivalent full cycles"
+set "M=05_analysis\monthly_annual_storage_metrics"
 call :run "Monthly storage metrics" "%M%\monthly_storage_metrics.py"
 call :run "Annual earning and discharge" "%M%\annual_storage_metrics.py"
 call :run "Calculation workbook (Excel)" "%M%\make_calculation_excel.py"

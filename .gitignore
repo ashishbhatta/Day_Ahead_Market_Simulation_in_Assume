@@ -5,7 +5,7 @@
 08_unused_and_review_files/
 
 # Regenerable / local files
-03_simulation_runs/New_simulation_using_with_grafana/outputs/local_db/
+03_simulation_runs/New_simulation_grafana/outputs/local_db/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/

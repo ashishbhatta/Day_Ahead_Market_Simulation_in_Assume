@@ -55,7 +55,7 @@ market anlaysis/
 ├── 02_processed_data/           availability factors, demand units, cost data (scripts + outputs)
 ├── 03_simulation_runs/
 │   ├── New_simulation/          ASSUME scenarios (inputs per case) and the simulation scripts
-│   └── New_simulation_using_with_grafana/   same, with optional database / Grafana output (Docker)
+│   └── New_simulation_grafana/   same, with optional database / Grafana output (Docker)
 ├── 04_simulation_outputs/       results of the validated runs (<case>_iex_dam/), summaries, figures
 ├── 05_analysis/                 one folder per analysis of the paper (script + results + README)
 ├── 06_paper_figures_and_tables/ manuscript sources, figure/table source map, reviewer responses
@@ -66,6 +66,8 @@ market anlaysis/
 The project keeps its data in the numbered folders (`01_raw_data` to `04_simulation_outputs`)
 instead of a single `data/` folder. Each dataset stays next to the scripts that produce or use it,
 as documented in `07_documentation/data_source_mapping.xlsx`.
+
+> **Unzipping the GitHub download:** extract into a short folder such as `C:\DAM\`. Windows' built-in "Extract All" adds the long folder name `Day_Ahead_Market_Simulation_in_Assume-round2-portable` twice, which can push some paths past Windows' 260-character limit. Using `git clone` or 7-Zip avoids the problem.
 
 ## One-click setup (Windows)
 
@@ -117,9 +119,9 @@ from any folder:
 | Step | Command (from the project folder) | Output |
 |---|---|---|
 | Daily wind / biomass generation from CEA reports | `python "01_raw_data\CEA_daily_generation_reports\wind_data_extract.py"` (and `Bagess_data_extract.py`) | `Daily_Wind_Generation_extracted.xlsx`, `Daily_Biomass_Generation_extracted.xlsx` (the hand-edited `Daily_*_Generation.xlsx` workbooks with capacity and availability factor are left unchanged) |
-| Hydro availability factor | `python "02_processed_data\availability_factor_preparation\hydro\availability_factor_hydropower.py"` | `Hydro_availability_15min.csv` |
-| Solar availability factor | `python "02_processed_data\availability_factor_preparation\solar\solar_availability_factor.py"` | `solar_availability_df.csv` |
-| Wind and biomass availability factor | `python "02_processed_data\availability_factor_preparation\wind and biomass\Availabity_factor_wind_biomass.py" --start 2026-01-01 --end 2026-01-31` | `re_data\*_availability_15min_*.csv` |
+| Hydro availability factor | `python "02_processed_data\availability_factors\hydro\availability_factor_hydropower.py"` | `Hydro_availability_15min.csv` |
+| Solar availability factor | `python "02_processed_data\availability_factors\solar\solar_availability_factor.py"` | `solar_availability_df.csv` |
+| Wind and biomass availability factor | `python "02_processed_data\availability_factors\wind and biomass\Availabity_factor_wind_biomass.py" --start 2026-01-01 --end 2026-01-31` | `re_data\*_availability_15min_*.csv` |
 | Demand units from IEX aggregate demand | `python "02_processed_data\demand_units\demand_units_extractor.py"` | `demand_units\output\`, `plots\` |
 | Market simulation (one case per call) | `python "03_simulation_runs\New_simulation\run_simulations.py" iex2026_jan_nostorage` | `04_simulation_outputs\<case>_iex_dam\` |
 | Price forecasts for the storage cases | `python "03_simulation_runs\New_simulation\make_forecasts.py"` | `forecasts_df.csv` of the storage cases |
@@ -127,7 +129,7 @@ from any folder:
 | Paper figures | `python "03_simulation_runs\New_simulation\plot_figures.py"` | `04_simulation_outputs\figures\` |
 | MCP / MCV error metrics | `python "05_analysis\mcp_error_metrics\mcp_error_metrics.py"` (and `mcv_error_metrics`) | `mcp_error_summary.csv` |
 | Price duration curves | `python "05_analysis\Price_duration plot _and_analysis\price_duration_analysis.py"` | `figures\`, `duration_stats_*.csv` |
-| Monthly / annual storage metrics and revenue gap | `python "05_analysis\Monthly charged and discharged energy, revenue, average prices, and equivalent full cycles\monthly_storage_metrics.py"` (then `annual_storage_metrics.py`) | `*_storage_metrics.csv` |
+| Monthly / annual storage metrics and revenue gap | `python "05_analysis\monthly_annual_storage_metrics\monthly_storage_metrics.py"` (then `annual_storage_metrics.py`) | `*_storage_metrics.csv` |
 | Calculation workbook with Excel formulas | `python "...\make_calculation_excel.py"` (same folder) | `storage_revenue_calculation.xlsx` |
 | Simulated vs actual IEX prices (Table 11) | `python "05_analysis\storage revenue compartion actual and simulated\actual_vs_simulated_revenue.py"` | `table11_actual_vs_simulated.csv` |
 | Reserve availability (Table 13) | `python "05_analysis\Reserve availability and potential calculations\reserve_availability.py"` | `table13_reserve.csv` |
@@ -180,7 +182,7 @@ The set-up was tested on 14 Dec 2026 with a fresh environment created from `envi
   9d572b6f of github.com/assume-framework/assume). It is not on PyPI, so it is bundled as a wheel in
   `vendor/` (MIT licence in `vendor/ASSUME_LICENSE.txt`). The package versions in `environment.yml`
   are those with which the results in `04_simulation_outputs` were validated.
-- **Grafana variant:** `03_simulation_runs\New_simulation_using_with_grafana` can also write the
+- **Grafana variant:** `03_simulation_runs\New_simulation_grafana` can also write the
   results to a database. The default (`csv`) works offline. The `timescale` option needs Docker
   Desktop and the ASSUME docker set-up.
 - **Rewritten files:** running the examples rewrites their result files (CSV, figures, Excel) in
