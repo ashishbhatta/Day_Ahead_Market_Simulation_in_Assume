@@ -47,6 +47,8 @@ copy the new forecasts from `Heuristic_simulation`.
 To add another agent (e.g. reinforcement learning), see `..\common\README.md`.
 
 ## Strategy
+Full explanation with worked numerical examples: [`DMAS_STRATEGY.md`](DMAS_STRATEGY.md).
+
 Each day a linear program finds the schedule with the highest arbitrage profit on the price forecast.
 It is offered as one order per 15-min block (market: `pay_as_clear`). Daily limit prices, capped to 1-10,000:
 - buy limit = average planned selling price x eta_c x eta_d - charging cost
