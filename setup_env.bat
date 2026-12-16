@@ -11,6 +11,10 @@ rem ===========================================================================
 setlocal
 cd /d "%~dp0"
 set "ENV_NAME=iex_analysis"
+rem IEX_ENV can give the environment another name (used for testing)
+if defined IEX_ENV set "ENV_NAME=%IEX_ENV%"
+rem ignore packages in the user's own Python folder (AppData\Roaming\Python), e.g. another ASSUME version
+set "PYTHONNOUSERSITE=1"
 set "INSTALLER=%TEMP%\Miniforge3-Windows-x86_64.exe"
 set "INSTALLER_URL=https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Windows-x86_64.exe"
 
@@ -54,7 +58,7 @@ if errorlevel 1 (
 
 echo.
 echo [4/4] Checking the installation...
-call "%CONDA_ROOT%\condabin\conda.bat" run -n %ENV_NAME% python -c "import numpy, pandas, scipy, matplotlib, openpyxl, sklearn, plotly, requests, yaml, assume; print('All libraries import correctly. ASSUME', assume.__version__ if hasattr(assume, '__version__') else '')"
+call "%CONDA_ROOT%\condabin\conda.bat" run -n %ENV_NAME% python -c "import sys, numpy, pandas, scipy, matplotlib, openpyxl, sklearn, plotly, requests, yaml, assume, assume.strategies.dmas_storage_simple; assert assume.__file__.startswith(sys.prefix), 'ASSUME is not installed in this environment: ' + assume.__file__; print('All libraries import correctly. ASSUME', assume.__version__ if hasattr(assume, '__version__') else '')"
 if errorlevel 1 (
     echo ERROR: Some libraries could not be imported.
     goto :fail
@@ -65,6 +69,8 @@ echo ===========================================================================
 echo  Setup complete.
 echo   - run_all_examples.bat        : data preparation and all analysis scripts (offline)
 echo   - run_market_simulations.bat  : re-run the ASSUME market simulations (about 20 min)
+echo   - run_dmas_simulations.bat    : PSH and BESS with the DMAS bidding agent (about 5-10 min)
+echo   - start_grafana.bat           : optional, charts of the simulations in the browser (Docker)
 echo  See README.md for details.
 echo ===========================================================================
 pause

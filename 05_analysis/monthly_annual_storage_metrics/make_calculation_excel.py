@@ -6,7 +6,7 @@ formulas), the monthly table, and the annual earning / discharge / ARR / revenue
 
 Input data are read in place (nothing is copied):
   04_simulation_outputs/<case>_iex_dam/market_meta.csv, unit_dispatch.csv
-  03_simulation_runs/New_simulation/<case>/storage_units.csv
+  03_simulation_runs/Heuristic_simulation/<case>/storage_units.csv
 
 Requires pandas and openpyxl (pip install openpyxl if it is missing).
 Usage:  python make_calculation_excel.py
@@ -24,7 +24,7 @@ from openpyxl.utils import get_column_letter
 FOLDER = Path(__file__).resolve().parent
 ROOT = next(p for p in FOLDER.parents if (p / "04_simulation_outputs").is_dir())   # project folder
 RESULTS = ROOT / "04_simulation_outputs"
-CASES_DIR = ROOT / "03_simulation_runs" / "New_simulation"
+CASES_DIR = ROOT / "03_simulation_runs" / "Heuristic_simulation"
 OUT = FOLDER / "storage_revenue_calculation.xlsx"
 
 MONTHS = {"Jan": ("2026-01-01", "2026-02-01"), "Jun": ("2026-06-01", "2026-07-01")}
@@ -86,7 +86,7 @@ lines = [
      "(one value per 15-min product).", BLACK),
     ("Executed power (MW, + discharge / - charge) and SOC (fraction): 04_simulation_outputs\\"
      "<case>_iex_dam\\unit_dispatch.csv, columns power and soc of the storage unit.", BLACK),
-    ("Storage parameters: 03_simulation_runs\\New_simulation\\<case>\\storage_units.csv.", BLACK),
+    ("Storage parameters: 03_simulation_runs\\Heuristic_simulation\\<case>\\storage_units.csv.", BLACK),
     ("Cases: iex2026_jan_psh, iex2026_jan_bess, iex2026_jun_psh, iex2026_jun_bess.", BLACK),
     ("", BLACK),
     ("Formulas (dt = 0.25 h, 1 INR = 1.6 NPR)", BOLD),

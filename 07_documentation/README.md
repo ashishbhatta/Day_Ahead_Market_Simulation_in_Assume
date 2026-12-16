@@ -83,13 +83,13 @@ Annual totals: PSH 5.67 × (156.03 + 119.02) = 1,558.6; BESS 5.67 × (144.50 + 1
 
 ## 4. How to reproduce
 
-1. **Use the ASSUME version from August 2026.** The copy at `C:\Users\Ashmita\assume` is commit `4d2cb736` (6 Aug 2026) from https://github.com/assume-framework/assume, with only one blank line changed. The current `D:\assume` (26 Nov 2026) gives different results because several storage bugs were fixed in between (#906, #908, #909, #927).
+1. **Use the ASSUME version from August 2026.** The copy at `<ASSUME folder>` is commit `4d2cb736` (6 Aug 2026) from https://github.com/assume-framework/assume, with only one blank line changed. The current `D:\assume` (26 Nov 2026) gives different results because several storage bugs were fixed in between (#906, #908, #909, #927).
    Verified: June PSH re-run with `4d2cb736` → 119.02 M NPR, with all 2,688 block prices and 1,973 storage bids identical to the paper run. The other three runs have not been re-run.
 2. **⚠ Do not run the paper scripts inside this folder.** Each script writes to `outputs/<scenario>_iex_dam/` and **overwrites** the paper output. This is how the BESS-June CSV was lost. Copy the run folder elsewhere and run it there:
    ```
    copy 03_simulation_runs\A_PAPER_PSH_Jan_June_2026\Market modelling IEX  → a new folder
    cd <new folder>
-   set PYTHONPATH=C:\Users\Ashmita\assume
+   set PYTHONPATH=<ASSUME folder>
    python example_june.py
    ```
    The scripts use `data_format = "timescale"` (PostgreSQL/Grafana via Docker). For CSV output only, set `data_format = "local_db"`.
@@ -121,5 +121,5 @@ Details are in `market_order_csv_identification.md`, Sec. 6.
    * `06_…/MDPI_paper_materials/June and Jan market order with monte carlo` and `…/mehod and materials` are byte-identical copies of the folders in `05_analysis` and `02_processed_data`.
    * `data_inventory.xlsx` gives the number of identical copies for every file.
 9. **Broken absolute paths** (they pointed outside the project before the reorganisation and were not changed):
-   * `analyze.py` points to `C:\Users\Ashmita\Desktop\June and Jan market order with monte carlo`.
-   * The wind-data extract scripts point to `C:\Users\Ashmita\Downloads\wind data`.
+   * `analyze.py` points to `<local folder>\June and Jan market order with monte carlo`.
+   * The wind-data extract scripts point to `<local folder>\Downloads\wind data`.

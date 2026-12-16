@@ -5,6 +5,7 @@ if [ "${IEX_NO_CONDA:-0}" = "1" ]; then
     echo "IEX_NO_CONDA=1: using $(command -v python)"
     return 0 2>/dev/null || exit 0
 fi
+export PYTHONNOUSERSITE=1   # ignore packages in ~/.local (another ASSUME version there would be used otherwise)
 . "$(dirname "${BASH_SOURCE[0]}")/find_conda.sh"
 if [ -z "$CONDA_ROOT" ]; then
     echo "ERROR: conda was not found. Run ./setup_env.sh first."

@@ -17,7 +17,7 @@ How it is done
 4. The simulated MCP of 1-30 June is compared with the actual IEX MCP (same 2,880 blocks):
        MAE = mean(|MCP_sim - MCP_actual|),   change = (MAE_f - MAE_base) / MAE_base
 
-Inputs are read from  03_simulation_runs/New_simulation  (base case folder and actual IEX MCP);
+Inputs are read from  03_simulation_runs/Heuristic_simulation  (base case folder and actual IEX MCP);
 the scenario folders, ASSUME outputs and results are written next to this script in
 05_analysis/thermal_sensitivity/.
 
@@ -39,7 +39,7 @@ from pathlib import Path
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent                              # .../05_analysis
-SIM = next(p for p in HERE.parents if (p / "03_simulation_runs").is_dir()) / "03_simulation_runs" / "New_simulation"         # validated simulation folder
+SIM = next(p for p in HERE.parents if (p / "03_simulation_runs").is_dir()) / "03_simulation_runs" / "Heuristic_simulation"         # validated simulation folder
 BASE_CASE = "iex2026_jun_nostorage"
 ACTUAL_MCP = SIM / "iex2026_jun_psh" / "forecasts_df_actual_mcp.csv"
 WORK = HERE / "thermal_sensitivity"    # input folders + ASSUME outputs of this test

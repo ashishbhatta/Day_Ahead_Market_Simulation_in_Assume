@@ -1,2 +1,0 @@
-,capacity,efficiency_charge,efficiency_discharge,max_power_charge,max_power_discharge,max_soc,min_power_charge,min_power_discharge,min_soc,node,simulation,technology,unit_operator
-Storage Nepal,600,0.89,0.83,-100,100,1,0,0,0.01,node0,iex2026_jun_psh_iex_dam,PSPP,NepalOperator

@@ -17,8 +17,7 @@ Both use the validated simulation re-run of January and June 2026.
 
 ## How to run
 
-Use the ASSUME Python environment (`conda activate assume_dmas`, or
-`C:\Users\Ashmita\Desktop\claude\assume\.venv\Scripts\python.exe`). Only pandas and numpy are needed.
+Use the project environment (`conda activate iex_analysis`). Only pandas and numpy are needed.
 Open a terminal in this folder and run:
 
 ```
@@ -34,7 +33,7 @@ The scripts do not copy any simulation files into this folder. They read the fil
 |---|---|
 | Simulated market clearing price (MCP) of each 15-min block | `04_simulation_outputs\<case>_iex_dam\market_meta.csv` (column `price`, INR/MWh) |
 | Executed storage power and SOC of each block | `04_simulation_outputs\<case>_iex_dam\unit_dispatch.csv` (columns `power`, `soc`) |
-| Storage parameters | `03_simulation_runs\New_simulation\<case>\storage_units.csv` |
+| Storage parameters | `03_simulation_runs\Heuristic_simulation\<case>\storage_units.csv` |
 
 The cases are `iex2026_jan_psh`, `iex2026_jan_bess`, `iex2026_jun_psh` and `iex2026_jun_bess`.
 

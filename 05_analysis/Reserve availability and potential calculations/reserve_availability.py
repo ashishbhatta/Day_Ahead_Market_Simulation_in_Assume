@@ -23,7 +23,7 @@ For reference the script also reports the "idle only" definitions (neither charg
 Inputs (read in place, nothing is copied into this folder), inside the project folder:
   04_simulation_outputs/<case>_iex_dam/unit_dispatch.csv  executed power (MW, + discharge,
                                                                           - charge) and SOC per 15-min block
-  03_simulation_runs/New_simulation/<case>/storage_units.csv             capacity, SOC_min, eta_dis
+  03_simulation_runs/Heuristic_simulation/<case>/storage_units.csv             capacity, SOC_min, eta_dis
 
 Usage:  python reserve_availability.py
 Output (this folder): reserve_hours_monthly.csv, reserve_availability_annual.csv, table13_reserve.csv
@@ -35,7 +35,7 @@ import pandas as pd
 
 HERE = Path(__file__).resolve().parent
 ROOT = next(p for p in HERE.parents if (p / "04_simulation_outputs").is_dir())   # project folder
-CASES_DIR = ROOT / "03_simulation_runs" / "New_simulation"
+CASES_DIR = ROOT / "03_simulation_runs" / "Heuristic_simulation"
 RESULTS = ROOT / "04_simulation_outputs"
 
 DT = 0.25                    # h per block

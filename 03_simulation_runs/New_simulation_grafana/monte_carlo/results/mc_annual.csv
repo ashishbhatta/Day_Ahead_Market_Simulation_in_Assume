@@ -1,3 +1,0 @@
-plant,n,base,mean,std,std_error_of_mean,p5,p95,change_of_mean_vs_base_pct,ARR,gap_at_mean
-PSH,10000,283.01,284.52,1.11,0.011,282.61,286.22,0.53,2122.0,1837.5
-BESS,10000,283.69,281.01,1.22,0.012,278.87,282.85,-0.94,1915.0,1634.0

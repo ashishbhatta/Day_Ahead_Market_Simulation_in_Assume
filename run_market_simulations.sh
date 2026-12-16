@@ -7,6 +7,7 @@
 #    4. validation, figures, and the thermal-availability sensitivity (x0.8 / x1.2)
 #  Results are written to 04_simulation_outputs (the bundled results are replaced by
 #  the re-run, which gives the same numbers). Run ./setup_env.sh once before.
+#  If Grafana is running (./start_grafana.sh, optional), the results are also stored there.
 # ===========================================================================
 cd "$(dirname "$0")"
 . tools/activate_env.sh || exit 1
@@ -26,7 +27,7 @@ run() {   # $1 = label, $2 = script (relative to the project folder), $3... = ar
     fi
 }
 
-S="03_simulation_runs/New_simulation"
+S="03_simulation_runs/Heuristic_simulation"
 run "Market without storage, January" "$S/run_simulations.py" iex2026_jan_nostorage
 run "Market without storage, June" "$S/run_simulations.py" iex2026_jun_nostorage
 run "Price forecasts for the storage plants" "$S/make_forecasts.py"

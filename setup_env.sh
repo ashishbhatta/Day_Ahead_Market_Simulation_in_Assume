@@ -12,6 +12,7 @@
 set -u
 cd "$(dirname "$0")"
 ENV_NAME="${IEX_ENV:-iex_analysis}"
+export PYTHONNOUSERSITE=1   # ignore packages in ~/.local, e.g. another ASSUME version
 
 fail() { echo; echo "ERROR: $1"; echo "Setup did not finish."; exit 1; }
 
@@ -54,7 +55,7 @@ fi
 
 echo
 echo "[4/4] Checking the installation..."
-conda run -n "$ENV_NAME" python -c "import numpy, pandas, scipy, matplotlib, openpyxl, sklearn, plotly, requests, yaml, assume; print('All libraries import correctly. ASSUME', getattr(assume, '__version__', ''))" \
+conda run -n "$ENV_NAME" python -c "import sys, numpy, pandas, scipy, matplotlib, openpyxl, sklearn, plotly, requests, yaml, assume, assume.strategies.dmas_storage_simple; assert assume.__file__.startswith(sys.prefix), 'ASSUME is not installed in this environment: ' + assume.__file__; print('All libraries import correctly. ASSUME', getattr(assume, '__version__', ''))" \
     || fail "some libraries could not be imported."
 
 echo
@@ -62,5 +63,7 @@ echo "==========================================================================
 echo " Setup complete."
 echo "  - ./run_all_examples.sh        : data preparation and all analysis scripts (offline)"
 echo "  - ./run_market_simulations.sh  : re-run the ASSUME market simulations (about 20 min)"
+echo "  - ./run_dmas_simulations.sh    : PSH and BESS with the DMAS bidding agent (about 5-10 min)"
+echo "  - ./start_grafana.sh           : optional, charts of the simulations in the browser (Docker)"
 echo " See README.md for details."
 echo "==========================================================================="

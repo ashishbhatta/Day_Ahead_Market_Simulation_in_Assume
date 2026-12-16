@@ -24,10 +24,10 @@ call :run "Wind and biomass availability factor, January 2026" "02_processed_dat
 call :run "IEX aggregate demand to 10 demand units" "02_processed_data\demand_units\demand_units_extractor.py" --no-plot
 
 rem ---------------- B. simulation post-processing ----------------
-call :run "Validate the simulation runs (results_summary)" "03_simulation_runs\New_simulation\validate_results.py"
-call :run "Arbitrage with actual IEX prices (price-taker)" "03_simulation_runs\New_simulation\actual_price_arbitrage.py"
-call :run "Reserve availability hours" "03_simulation_runs\New_simulation\reserve_hours.py"
-call :run "Paper result figures" "03_simulation_runs\New_simulation\plot_figures.py"
+call :run "Validate the simulation runs (results_summary)" "03_simulation_runs\Heuristic_simulation\validate_results.py"
+call :run "Arbitrage with actual IEX prices (price-taker)" "03_simulation_runs\Heuristic_simulation\actual_price_arbitrage.py"
+call :run "Reserve availability hours" "03_simulation_runs\Heuristic_simulation\reserve_hours.py"
+call :run "Paper result figures" "03_simulation_runs\Heuristic_simulation\plot_figures.py"
 for %%C in (jan_psh jan_bess jun_psh jun_bess) do call :run "Market-order summary iex2026_%%C" "04_simulation_outputs\iex2026_%%C_iex_dam\market_order_analysis.py"
 
 rem ---------------- C. analysis (05_analysis) ----------------

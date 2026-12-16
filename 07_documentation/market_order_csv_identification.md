@@ -109,7 +109,7 @@ Each is excluded because its recomputed revenue does not match any paper value.
 
 ## 5. Reproducibility test
 
-* Re-running June PSH from the saved inputs with **ASSUME commit `4d2cb736` (6 Aug 2026), located at `C:\Users\Ashmita\assume`**, reproduced the paper run **exactly**: 119.02 M NPR, all 2,688 block MCPs identical, all 1,973 storage bids identical.
+* Re-running June PSH from the saved inputs with **ASSUME commit `4d2cb736` (6 Aug 2026), located at `<ASSUME folder>`**, reproduced the paper run **exactly**: 119.02 M NPR, all 2,688 block MCPs identical, all 1,973 storage bids identical.
 * The current install, `D:\assume` (commit `1f3253f7`, 26 Nov 2026, re-cloned 2 Dec), gives **86.76 M NPR** from the same inputs. Between the two versions the ASSUME developers fixed several storage bugs: #908 "SoC limit ignoring already committed power", #909 "stale storage SoC", #906 "storage ramping", #927 "swapped storage efficiencies in the unit export".
 * Only June PSH was re-run. The other three paper runs are expected, but not verified, to reproduce with the same ASSUME version.
 * The run used a placeholder for the `psycopg2` package (only needed for PostgreSQL error handling) and a local SQLite database instead of TimescaleDB.

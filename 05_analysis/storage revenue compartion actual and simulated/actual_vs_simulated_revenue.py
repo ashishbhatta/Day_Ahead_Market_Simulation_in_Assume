@@ -6,8 +6,8 @@ January and June 2026. The plant is a price-taker: same bidding rule, bid prices
 with the actual IEX MCP as its price forecast.
 
 Inputs (read in place, nothing is copied into this folder), inside the project folder:
-  03_simulation_runs/New_simulation/<case>/forecasts_df_actual_mcp.csv   actual IEX MCP (INR/MWh)
-  03_simulation_runs/New_simulation/<case>/storage_units.csv             storage parameters
+  03_simulation_runs/Heuristic_simulation/<case>/forecasts_df_actual_mcp.csv   actual IEX MCP (INR/MWh)
+  03_simulation_runs/Heuristic_simulation/<case>/storage_units.csv             storage parameters
   04_simulation_outputs/<case>_iex_dam/                  simulated-market run
         market_meta.csv (MCP), unit_dispatch.csv (executed power, SOC)
   04_simulation_outputs/iex2026_<month>_nostorage_iex_dam/market_meta.csv
@@ -52,7 +52,7 @@ import pandas as pd
 
 HERE = Path(__file__).resolve().parent
 ROOT = next(p for p in HERE.parents if (p / "04_simulation_outputs").is_dir())   # project folder
-CASES_DIR = ROOT / "03_simulation_runs" / "New_simulation"
+CASES_DIR = ROOT / "03_simulation_runs" / "Heuristic_simulation"
 RESULTS = ROOT / "04_simulation_outputs"
 
 DT = 0.25

@@ -93,7 +93,8 @@ def main():
     ap.add_argument("--sim", type=Path, default=BASE / "04_simulation_outputs")
     args = ap.parse_args()
 
-    order_files = sorted(args.sim.rglob("market_orders.csv"))
+    # runs directly in the folder = the paper's runs; subfolders (dmas, ...) hold other bidding agents
+    order_files = sorted(args.sim.glob("*/market_orders.csv")) or sorted(args.sim.rglob("market_orders.csv"))
     if not order_files:
         raise SystemExit(f"No market_orders.csv found under {args.sim}")
     print(f"Found {len(order_files)} market_orders.csv file(s)\n")

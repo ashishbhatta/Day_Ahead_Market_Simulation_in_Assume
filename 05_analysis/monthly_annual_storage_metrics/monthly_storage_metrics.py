@@ -5,7 +5,7 @@ Nothing is copied into this folder: the inputs are read where they are.
   - simulation results : 04_simulation_outputs/<case>_iex_dam/
         market_meta.csv    simulated MCP of every 15-min block      (INR/MWh)
         unit_dispatch.csv  executed power (+ discharge / - charge) and SOC of the storage unit
-  - storage parameters : 03_simulation_runs/New_simulation/<case>/storage_units.csv
+  - storage parameters : 03_simulation_runs/Heuristic_simulation/<case>/storage_units.csv
         capacity, efficiencies, SOC limits
 
 Everything uses the executed dispatch of the calendar month (Jan 1-31, Jun 1-30), priced at
@@ -38,7 +38,7 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 ROOT = next(p for p in HERE.parents if (p / "04_simulation_outputs").is_dir())   # project folder
 RESULTS = ROOT / "04_simulation_outputs"     # simulation results
-CASES_DIR = ROOT / "03_simulation_runs" / "New_simulation"       # storage_units.csv per case
+CASES_DIR = ROOT / "03_simulation_runs" / "Heuristic_simulation"       # storage_units.csv per case
 
 STUDY_CASE = "iex_dam"
 NPR_PER_INR = 1.6

@@ -1,0 +1,53 @@
+# Optional: TimescaleDB + Grafana to look at the simulation results in the browser.
+# Start / stop with start_grafana and stop_grafana in the project folder.
+#
+# Based on the docker set-up of ASSUME (MIT licence, see ../vendor/ASSUME_LICENSE.txt).
+# The login assume/assume is ASSUME's public default. Both ports are only open on this computer
+# (127.0.0.1), not in the network. To use other ports, set IEX_DB_PORT / IEX_GRAFANA_PORT.
+name: iex-grafana
+
+services:
+  db:
+    image: timescale/timescaledb:latest-pg17
+    container_name: iex_db
+    environment:
+      POSTGRES_USER: assume
+      POSTGRES_PASSWORD: assume
+      POSTGRES_DB: assume
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:${IEX_DB_PORT:-5432}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U assume -d assume"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+
+  grafana:
+    image: grafana/grafana:13.3.0
+    container_name: iex_grafana
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      GF_AUTH_ANONYMOUS_ENABLED: "true" # look at the charts without login
+      GF_SECURITY_ADMIN_USER: assume
+      GF_SECURITY_ADMIN_PASSWORD: assume
+      GF_INSTALL_PLUGINS: marcusolsson-dynamictext-panel
+      GF_USERS_DEFAULT_THEME: light
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /etc/grafana/iex-dashboards/ASSUME.json
+    volumes:
+      - ./provisioning:/etc/grafana/provisioning:ro
+      - ./dashboards:/etc/grafana/iex-dashboards:ro
+    ports:
+      - "127.0.0.1:${IEX_GRAFANA_PORT:-3000}:3000"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://localhost:3000/api/health || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 60
+
+volumes:
+  db-data:

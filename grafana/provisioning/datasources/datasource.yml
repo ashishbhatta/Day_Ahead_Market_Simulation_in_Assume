@@ -1,0 +1,14 @@
+apiVersion: 1
+datasources:
+  - name: ASSUME
+    type: postgres
+    url: db:5432
+    user: assume
+    secureJsonData:
+      password: assume # ASSUME's public default; the database is only reachable from this computer
+    jsonData:
+      database: assume
+      sslmode: disable
+      postgresVersion: 1600
+      timescaledb: true
+    isDefault: true

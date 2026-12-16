@@ -7,6 +7,7 @@ rem    3. PSH and BESS in January and June (one run per process, keeps memory lo
 rem    4. validation, figures, and the thermal-availability sensitivity (x0.8 / x1.2)
 rem  Results are written to 04_simulation_outputs (the bundled results are replaced by
 rem  the re-run, which gives the same numbers). Run setup_env.bat once before.
+rem  If Grafana is running (start_grafana.bat, optional), the results are also stored there.
 rem ===========================================================================
 setlocal
 cd /d "%~dp0"
@@ -15,7 +16,7 @@ set "MPLBACKEND=Agg"
 set /a N=0
 set /a FAILED=0
 set "FAILED_LIST="
-set "S=03_simulation_runs\New_simulation"
+set "S=03_simulation_runs\Heuristic_simulation"
 
 call :run "Market without storage, January" "%S%\run_simulations.py" iex2026_jan_nostorage
 call :run "Market without storage, June" "%S%\run_simulations.py" iex2026_jun_nostorage

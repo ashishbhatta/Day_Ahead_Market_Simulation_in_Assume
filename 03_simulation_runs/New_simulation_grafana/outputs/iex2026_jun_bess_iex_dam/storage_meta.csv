@@ -1,2 +1,0 @@
-,capacity,efficiency_charge,efficiency_discharge,max_power_charge,max_power_discharge,max_soc,min_power_charge,min_power_discharge,min_soc,node,simulation,technology,unit_operator
-BESS Nepal,400,0.95,0.95,-100,100,0.95,0,0,0.05,node0,iex2026_jun_bess_iex_dam,BESS,NepalOperator

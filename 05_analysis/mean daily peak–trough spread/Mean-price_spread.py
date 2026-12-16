@@ -128,7 +128,8 @@ def main():
         print(f"[warn] no snapshot files found in {args.raw}")
 
     # ---- 2. Market orders (simulated) vs actual ----
-    order_files = sorted(args.sim.rglob("market_orders.csv"))
+    # runs directly in the folder = the paper's runs; subfolders (dmas, ...) hold other bidding agents
+    order_files = sorted(args.sim.glob("*/market_orders.csv")) or sorted(args.sim.rglob("market_orders.csv"))
     print(f"\nFound {len(order_files)} market_orders.csv file(s)")
 
     rows = []

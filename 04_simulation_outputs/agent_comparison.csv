@@ -1,0 +1,5 @@
+agent,plant,annual_earning_M_NPR,ARR_M_NPR,revenue_gap_M_NPR
+heuristic (paper),PSH,283.0,2122.0,1839.0
+heuristic (paper),BESS,283.7,1915.0,1631.3
+dmas,PSH,553.4,2122.0,1568.6
+dmas,BESS,454.9,1915.0,1460.1

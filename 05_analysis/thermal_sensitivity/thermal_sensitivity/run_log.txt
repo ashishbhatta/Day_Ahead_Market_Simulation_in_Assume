@@ -3,14 +3,14 @@ jun_thermal_100: 10 coal/lignite units, 12,689 MW -> 12,689 MW (fleet total 25,8
 jun_thermal_120: 10 coal/lignite units, 12,689 MW -> 15,226 MW (fleet total 28,405 MW)
 === running jun_thermal_080
 INFO:assume.world:Learning Strategies are not available. Check that you have torch installed.
-INFO:assume.scenario.loader_csv:Input files path: C:\Users\Ashmita\Desktop\market anlaysis\05_analysis\thermal_sensitivity/jun_thermal_080
+INFO:assume.scenario.loader_csv:Input files path: <local folder>\market anlaysis\05_analysis\thermal_sensitivity/jun_thermal_080
 INFO:assume.scenario.loader_csv:Study case: iex_dam
 INFO:assume.scenario.loader_csv:Simulation ID: jun_thermal_080_iex_dam
-INFO:assume.scenario.loader_csv:C:\Users\Ashmita\Desktop\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_080\unit_operators.csv not found. Returning None
-INFO:assume.scenario.loader_csv:C:\Users\Ashmita\Desktop\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_080\storage_units.csv not found. Returning None
-INFO:assume.scenario.loader_csv:C:\Users\Ashmita\Desktop\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_080\exchange_units.csv not found. Returning None
-INFO:assume.scenario.loader_csv:C:\Users\Ashmita\Desktop\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_080\industrial_dsm_units.csv not found. Returning None
-INFO:assume.scenario.loader_csv:C:\Users\Ashmita\Desktop\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_080\residential_dsm_units.csv not found. Returning None
+INFO:assume.scenario.loader_csv:<local folder>\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_080\unit_operators.csv not found. Returning None
+INFO:assume.scenario.loader_csv:<local folder>\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_080\storage_units.csv not found. Returning None
+INFO:assume.scenario.loader_csv:<local folder>\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_080\exchange_units.csv not found. Returning None
+INFO:assume.scenario.loader_csv:<local folder>\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_080\industrial_dsm_units.csv not found. Returning None
+INFO:assume.scenario.loader_csv:<local folder>\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_080\residential_dsm_units.csv not found. Returning None
 INFO:assume.scenario.loader_csv:save_frequency_hours is disabled due to CSV export being enabled. Data will be stored in the CSV files at the end of the simulation.
 INFO:assume.scenario.loader_csv:Adding markets
 INFO:assume.scenario.loader_csv:Read units from dataframe
@@ -8948,14 +8948,14 @@ WARNING:assume.markets.base_market:Order price 10099.008148755554 exceeds maximu
 jun_thermal_080_iex_dam 2026-06-30 00:00:00:  97%|█████████▋| 2592001/2685600 [01:46<00:04, 18784.22it/s]jun_thermal_080_iex_dam 2026-07-01 00:00:00:  97%|█████████▋| 2599201/2685600 [01:52<00:03, 23141.75it/s]
 === running jun_thermal_100
 INFO:assume.world:Learning Strategies are not available. Check that you have torch installed.
-INFO:assume.scenario.loader_csv:Input files path: C:\Users\Ashmita\Desktop\market anlaysis\05_analysis\thermal_sensitivity/jun_thermal_100
+INFO:assume.scenario.loader_csv:Input files path: <local folder>\market anlaysis\05_analysis\thermal_sensitivity/jun_thermal_100
 INFO:assume.scenario.loader_csv:Study case: iex_dam
 INFO:assume.scenario.loader_csv:Simulation ID: jun_thermal_100_iex_dam
-INFO:assume.scenario.loader_csv:C:\Users\Ashmita\Desktop\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_100\unit_operators.csv not found. Returning None
-INFO:assume.scenario.loader_csv:C:\Users\Ashmita\Desktop\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_100\storage_units.csv not found. Returning None
-INFO:assume.scenario.loader_csv:C:\Users\Ashmita\Desktop\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_100\exchange_units.csv not found. Returning None
-INFO:assume.scenario.loader_csv:C:\Users\Ashmita\Desktop\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_100\industrial_dsm_units.csv not found. Returning None
-INFO:assume.scenario.loader_csv:C:\Users\Ashmita\Desktop\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_100\residential_dsm_units.csv not found. Returning None
+INFO:assume.scenario.loader_csv:<local folder>\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_100\unit_operators.csv not found. Returning None
+INFO:assume.scenario.loader_csv:<local folder>\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_100\storage_units.csv not found. Returning None
+INFO:assume.scenario.loader_csv:<local folder>\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_100\exchange_units.csv not found. Returning None
+INFO:assume.scenario.loader_csv:<local folder>\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_100\industrial_dsm_units.csv not found. Returning None
+INFO:assume.scenario.loader_csv:<local folder>\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_100\residential_dsm_units.csv not found. Returning None
 INFO:assume.scenario.loader_csv:save_frequency_hours is disabled due to CSV export being enabled. Data will be stored in the CSV files at the end of the simulation.
 INFO:assume.scenario.loader_csv:Adding markets
 INFO:assume.scenario.loader_csv:Read units from dataframe
@@ -17893,14 +17893,14 @@ WARNING:assume.markets.base_market:Order price 10099.008148755554 exceeds maximu
 jun_thermal_100_iex_dam 2026-06-30 00:00:00:  97%|█████████▋| 2592001/2685600 [01:06<00:04, 21041.57it/s]jun_thermal_100_iex_dam 2026-07-01 00:00:00:  97%|█████████▋| 2599201/2685600 [01:12<00:02, 36062.81it/s]
 === running jun_thermal_120
 INFO:assume.world:Learning Strategies are not available. Check that you have torch installed.
-INFO:assume.scenario.loader_csv:Input files path: C:\Users\Ashmita\Desktop\market anlaysis\05_analysis\thermal_sensitivity/jun_thermal_120
+INFO:assume.scenario.loader_csv:Input files path: <local folder>\market anlaysis\05_analysis\thermal_sensitivity/jun_thermal_120
 INFO:assume.scenario.loader_csv:Study case: iex_dam
 INFO:assume.scenario.loader_csv:Simulation ID: jun_thermal_120_iex_dam
-INFO:assume.scenario.loader_csv:C:\Users\Ashmita\Desktop\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_120\unit_operators.csv not found. Returning None
-INFO:assume.scenario.loader_csv:C:\Users\Ashmita\Desktop\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_120\storage_units.csv not found. Returning None
-INFO:assume.scenario.loader_csv:C:\Users\Ashmita\Desktop\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_120\exchange_units.csv not found. Returning None
-INFO:assume.scenario.loader_csv:C:\Users\Ashmita\Desktop\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_120\industrial_dsm_units.csv not found. Returning None
-INFO:assume.scenario.loader_csv:C:\Users\Ashmita\Desktop\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_120\residential_dsm_units.csv not found. Returning None
+INFO:assume.scenario.loader_csv:<local folder>\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_120\unit_operators.csv not found. Returning None
+INFO:assume.scenario.loader_csv:<local folder>\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_120\storage_units.csv not found. Returning None
+INFO:assume.scenario.loader_csv:<local folder>\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_120\exchange_units.csv not found. Returning None
+INFO:assume.scenario.loader_csv:<local folder>\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_120\industrial_dsm_units.csv not found. Returning None
+INFO:assume.scenario.loader_csv:<local folder>\market anlaysis\05_analysis\thermal_sensitivity\jun_thermal_120\residential_dsm_units.csv not found. Returning None
 INFO:assume.scenario.loader_csv:save_frequency_hours is disabled due to CSV export being enabled. Data will be stored in the CSV files at the end of the simulation.
 INFO:assume.scenario.loader_csv:Adding markets
 INFO:assume.scenario.loader_csv:Read units from dataframe

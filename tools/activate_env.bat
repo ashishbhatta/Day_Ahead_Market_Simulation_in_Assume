@@ -9,6 +9,8 @@ if not defined CONDA_ROOT (
     exit /b 1
 )
 rem IEX_ENV can name another environment or an environment folder (used for testing)
+rem ignore packages in the user's own Python folder (another ASSUME version there would be used otherwise)
+set "PYTHONNOUSERSITE=1"
 if not defined IEX_ENV set "IEX_ENV=iex_analysis"
 call "%CONDA_ROOT%\condabin\conda.bat" activate "%IEX_ENV%"
 if errorlevel 1 (

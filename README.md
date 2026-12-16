@@ -42,8 +42,11 @@ market anlaysis/
 ├── setup_env.bat                ONE-CLICK SETUP: installs conda if needed and creates the environment
 ├── run_all_examples.bat         runs all offline example scripts (data preparation + analysis)
 ├── run_market_simulations.bat   re-runs the ASSUME market simulations (about 15-25 min)
-├── setup_env.sh, run_all_examples.sh, run_market_simulations.sh   the same for macOS / Linux
+├── run_dmas_simulations.bat     PSH and BESS with the DMAS bidding agent (about 5-10 min, not in the paper)
+├── start_grafana.bat, stop_grafana.bat   OPTIONAL: charts of the simulations in the browser (Docker)
+├── setup_env.sh, run_all_examples.sh, run_market_simulations.sh, run_dmas_simulations.sh, start_grafana.sh, stop_grafana.sh   the same for macOS / Linux
 ├── tools/                       helper scripts (find conda, activate the environment; .bat and .sh)
+├── grafana/                     optional Grafana set-up (database, dashboards, README)
 ├── vendor/                      ASSUME wheel (development build used for the paper) + its MIT licence
 │
 ├── 01_raw_data/                 raw input data (bundled)
@@ -55,9 +58,10 @@ market anlaysis/
 │   ├── generation_data/, Niti/              technology catalogue, generation data
 ├── 02_processed_data/           availability factors, demand units, cost data (scripts + outputs)
 ├── 03_simulation_runs/
-│   ├── New_simulation/          ASSUME scenarios (inputs per case) and the simulation scripts
-│   └── New_simulation_grafana/   same, with optional database / Grafana output (Docker)
-├── 04_simulation_outputs/       results of the validated runs (<case>_iex_dam/), summaries, figures
+│   ├── Heuristic_simulation/    the paper's runs: ASSUME scenarios (inputs per case), heuristic strategy, scripts
+│   ├── DMAS_simulation/         PSH and BESS with the DMAS (optimisation) bidding agent, not in the paper
+│   └── common/                  shared code of the bidding agents; how to add another one (e.g. RL)
+├── 04_simulation_outputs/       results of the validated runs (<case>_iex_dam/), summaries, figures; dmas/ = DMAS agent
 ├── 05_analysis/                 one folder per analysis of the paper (script + results + README)
 ├── 06_paper_figures_and_tables/ manuscript sources, figure/table source map, reviewer responses
 ├── 07_documentation/            data inventory, data-source mapping, audit scripts, literature
@@ -106,6 +110,8 @@ files, use the matching `.sh` scripts from a terminal opened in the project fold
 bash setup_env.sh               # finds conda or installs Miniforge into ~/miniforge3, creates "iex_analysis"
 bash run_all_examples.sh        # all offline example scripts (~2 min)
 bash run_market_simulations.sh  # re-run the ASSUME market simulations (~15-25 min)
+bash run_dmas_simulations.sh    # PSH and BESS with the DMAS bidding agent (~5-10 min)
+bash start_grafana.sh           # optional: Grafana charts (needs Docker)
 ```
 
 `setup_env.sh` does the same as `setup_env.bat`: it looks for Miniforge/Miniconda/Anaconda in the usual
@@ -132,6 +138,8 @@ font unless Times New Roman is installed (e.g. `sudo apt install ttf-mscorefonts
 |---|---|---|
 | `run_all_examples.bat` | All offline example scripts in order: data preparation → post-processing of the bundled simulation results → all analyses of the paper. At the end it lists any script that failed. | ~2 min |
 | `run_market_simulations.bat` | Re-runs the ASSUME market simulations (8 runs), validation, figures and the thermal sensitivity test. The bundled results in `04_simulation_outputs` are replaced by the re-run, which gives the same numbers. | ~15–25 min |
+| `run_dmas_simulations.bat` | PSH and BESS with the DMAS (optimisation-based) bidding agent (4 runs) and validation. Not in the paper; results go to `04_simulation_outputs\dmas`. | ~5-10 min |
+| `start_grafana.bat` | **Optional.** Starts Grafana (charts at http://localhost:3000) with Docker, and offers to install Docker Desktop if it is missing. If it is running, `run_market_simulations.bat` and `run_dmas_simulations.bat` also store their results there. See `grafana\README.md`. | some minutes the first time |
 
 Double-click the batch file, or run it from a command prompt in the project folder.
 
@@ -154,10 +162,10 @@ from any folder:
 | Solar availability factor | `python "02_processed_data\availability_factors\solar\solar_availability_factor.py"` | `solar_availability_df.csv` |
 | Wind and biomass availability factor | `python "02_processed_data\availability_factors\wind and biomass\Availabity_factor_wind_biomass.py" --start 2026-01-01 --end 2026-01-31` | `re_data\*_availability_15min_*.csv` |
 | Demand units from IEX aggregate demand | `python "02_processed_data\demand_units\demand_units_extractor.py"` | `demand_units\output\`, `plots\` |
-| Market simulation (one case per call) | `python "03_simulation_runs\New_simulation\run_simulations.py" iex2026_jan_nostorage` | `04_simulation_outputs\<case>_iex_dam\` |
-| Price forecasts for the storage cases | `python "03_simulation_runs\New_simulation\make_forecasts.py"` | `forecasts_df.csv` of the storage cases |
-| Validation of the runs | `python "03_simulation_runs\New_simulation\validate_results.py"` | `04_simulation_outputs\results_summary.md` |
-| Paper figures | `python "03_simulation_runs\New_simulation\plot_figures.py"` | `04_simulation_outputs\figures\` |
+| Market simulation (one case per call) | `python "03_simulation_runs\Heuristic_simulation\run_simulations.py" iex2026_jan_nostorage` | `04_simulation_outputs\<case>_iex_dam\` |
+| Price forecasts for the storage cases | `python "03_simulation_runs\Heuristic_simulation\make_forecasts.py"` | `forecasts_df.csv` of the storage cases |
+| Validation of the runs | `python "03_simulation_runs\Heuristic_simulation\validate_results.py"` | `04_simulation_outputs\results_summary.md` |
+| Paper figures | `python "03_simulation_runs\Heuristic_simulation\plot_figures.py"` | `04_simulation_outputs\figures\` |
 | MCP / MCV error metrics | `python "05_analysis\mcp_error_metrics\mcp_error_metrics.py"` (and `mcv_error_metrics`) | `mcp_error_summary.csv` |
 | Price duration curves | `python "05_analysis\Price_duration plot _and_analysis\price_duration_analysis.py"` | `figures\`, `duration_stats_*.csv` |
 | Monthly / annual storage metrics and revenue gap | `python "05_analysis\monthly_annual_storage_metrics\monthly_storage_metrics.py"` (then `annual_storage_metrics.py`) | `*_storage_metrics.csv` |
@@ -165,10 +173,11 @@ from any folder:
 | Simulated vs actual IEX prices (Table 11) | `python "05_analysis\storage revenue compartion actual and simulated\actual_vs_simulated_revenue.py"` | `table11_actual_vs_simulated.csv` |
 | Reserve availability (Table 13) | `python "05_analysis\Reserve availability and potential calculations\reserve_availability.py"` | `table13_reserve.csv` |
 | Thermal availability sensitivity | `python "05_analysis\thermal_sensitivity\thermal_sensitivity.py"` | `thermal_sensitivity\thermal_availability_results.csv` |
-| Monte Carlo (±5 % forecast error, 10,000 runs per case, several hours) | `python "03_simulation_runs\New_simulation\monte_carlo\run_mc.py"`, then `summarize_mc.py` | `monte_carlo\results\` |
+| Storage with the DMAS bidding agent (not in the paper; one case per call) | `python "03_simulation_runs\DMAS_simulation\run_simulations.py" iex2026_jan_psh`, then `validate_results.py` in the same folder | `04_simulation_outputs\dmas\` |
+| Monte Carlo (±5 % forecast error, 10,000 runs per case, several hours) | `python "03_simulation_runs\Heuristic_simulation\monte_carlo\run_mc.py"`, then `summarize_mc.py` | `monte_carlo\results\` |
 
 Most analysis folders have their own `README.md` with the formulas. The simulation workflow is
-explained step by step in `03_simulation_runs\New_simulation\USER_GUIDE.md`.
+explained step by step in `03_simulation_runs\Heuristic_simulation\USER_GUIDE.md`.
 
 ## Offline data note
 
@@ -213,8 +222,8 @@ The set-up was tested on 14 Dec 2026 with a fresh environment created from `envi
   9d572b6f of github.com/assume-framework/assume). It is not on PyPI, so it is bundled as a wheel in
   `vendor/` (MIT licence in `vendor/ASSUME_LICENSE.txt`). The package versions in `environment.yml`
   are those with which the results in `04_simulation_outputs` were validated.
-- **Grafana variant:** `03_simulation_runs\New_simulation_grafana` can also write the
-  results to a database. The default (`csv`) works offline. The `timescale` option needs Docker
-  Desktop and the ASSUME docker set-up.
+- **Database / Grafana:** the simulation scripts always write CSV files and can also store the results in a
+  database: `--db local_db` (one SQLite file) or Grafana's database (`start_grafana.bat`, used automatically when it
+  is running). See `grafana\README.md`.
 - **Rewritten files:** running the examples rewrites their result files (CSV, figures, Excel) in
   place with the same values.

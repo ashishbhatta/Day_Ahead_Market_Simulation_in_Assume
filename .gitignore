@@ -5,7 +5,6 @@
 08_unused_and_review_files/
 
 # Regenerable / local files
-03_simulation_runs/New_simulation_grafana/outputs/local_db/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
@@ -14,3 +13,15 @@ condaenv.*.requirements.txt
 ~$*
 *.tmp
 .env
+
+# Agent runs (dmas, rl, ...): large and quick to regenerate; their summary tables are kept
+04_simulation_outputs/*/iex2026_*/
+04_simulation_outputs/local_db/
+# written by ASSUME only when a database is used
+04_simulation_outputs/*/kpis.csv
+*.db
+*.db-journal
+
+# Learning agents
+learned_strategies/
+tensorboard/

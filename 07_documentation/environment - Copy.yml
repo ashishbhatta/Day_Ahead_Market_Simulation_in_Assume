@@ -207,4 +207,3 @@ dependencies:
       - werkzeug==3.1.4
       - windpowerlib==0.2.2
       - xarray==2025.6.1
-prefix: C:\Users\Ashmita\anaconda3\envs\assume
