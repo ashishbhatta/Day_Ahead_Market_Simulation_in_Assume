@@ -68,9 +68,6 @@ market anlaysis/
 └── 08_unused_and_review_files/  other projects and tools, not used in the paper
 ```
 
-The GitHub branch `round2-portable` leaves out `06_paper_figures_and_tables`,
-`07_documentation/literature`, `07_documentation/ppt` and `08_unused_and_review_files` (see `.gitignore`).
-
 The project keeps its data in the numbered folders (`01_raw_data` to `04_simulation_outputs`)
 instead of a single `data/` folder. Each dataset stays next to the scripts that produce or use it,
 as documented in `07_documentation/data_source_mapping.xlsx`.
